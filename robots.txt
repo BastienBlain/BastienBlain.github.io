@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bastienblain.github.io/sitemap.xml
